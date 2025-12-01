@@ -1,0 +1,153 @@
+body{
+    background-color: #00162B;
+    text-align: center;
+}
+
+#title{
+    margin: 20px;
+}
+
+h1{
+    color: white;
+}
+
+#buttonmusic {
+    margin: 20px auto;
+    height: 55px;
+    background-color: #FCD700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 180px;
+    transition: width 0.45s ease, background-color 0.3s ease;
+    overflow: hidden;
+}
+
+
+
+#buttonmusic:hover{
+    background-color: #c2a501;
+}
+
+#buttonmusic i{
+    font-size: 40px;
+    transition: transform 0.45s ease;
+}
+
+
+#buttonmusic .btn-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 3px;
+
+    width: 100%;
+    height: 100%;
+
+    white-space: nowrap; 
+}
+
+
+#buttonmusic.reproduciendo {
+    width: 240px; 
+    justify-content: center;
+}
+
+#buttonmusic.reproduciendo i {
+    transform: rotate(180deg);
+}
+
+#buttonmusic span {
+    font-size: 20px;
+    font-weight: 600;
+    color: #00162B;
+    display: inline-block;
+    width: 120px;
+    text-align: left; 
+     
+}
+
+
+#subtitle{
+    margin: 20px;
+}
+
+h2{
+    color: white;
+}
+
+#contenedorimg{
+    width: 850px;
+    height: 580px;
+    overflow: hidden;
+    border-radius: 50px;
+    margin: auto;
+}
+
+#contenedorimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+
+#botonesnav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#botonesnav button {
+    display: inline-block; 
+    vertical-align: middle; 
+    margin: 0 8px;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+
+}
+
+#botonesnav button.oculto {
+    opacity: 0;
+    visibility: hidden;     
+    pointer-events: none; 
+}
+
+#atras, #adelante {
+    width: 55px;        
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background-color: #DB0A40;
+    color: white;       
+    font-size: 22px;
+    text-align: center;
+    padding: 0;
+    cursor: pointer;
+    transition: 0.5s all;
+}
+
+#atras:hover, #adelante:hover {
+    background-color: #a70831;
+    transition: 0.5s all;
+}
+
+
+#casa {
+    height: 55px;
+    padding: 0 25px;
+    border-radius: 40px;
+    background-color: #DB0A40;
+    border: none;
+    color: white;
+    font-size: 16px;
+    line-height: 40px;
+    cursor: pointer;
+    transition: 0.5s all;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#casa:hover {
+    background-color: #a70831;
+    transition: 0.5s all;
+}
+
